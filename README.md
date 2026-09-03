@@ -1,4 +1,4 @@
-# the iptv list by hikamu 
+# the iptv list by 
 
 # Awesome IPTV
 
